@@ -1,0 +1,15 @@
+﻿# Laragon - binaries and tools (download separately)
+bin/
+
+# Database data
+data/
+
+# Temp files
+tmp/
+
+# Logs
+*.log
+
+# Binaries
+*.exe
+# Keep laragon.exe tracked? We'll exclude it specifically

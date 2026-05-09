@@ -1,0 +1,10 @@
+.demo-container{background:transparent;color:inherit;padding:12px 0;max-width:760px}
+.demo-container h4{margin:0 0 12px;color:inherit;font-weight:600}
+.btn-wrap{position:relative;display:inline-block}
+#infoBtn{background:#ffc107;color:#000;border:0;padding:10px 14px;border-radius:4px;cursor:pointer;font-weight:600}
+.tooltip{position:absolute;top:50%;left:100%;transform:translateY(-50%) translateX(8px);width:300px;visibility:hidden;opacity:0;transition:opacity .22s ease,transform .22s ease;border-radius:8px;box-shadow:0 6px 18px rgba(0,0,0,.2);z-index:10}
+.tooltip.activo{visibility:visible;opacity:1;transform:translateY(-50%) translateX(0)}
+.tooltip::before{content:"";position:absolute;left:-8px;top:50%;transform:translateY(-50%);border-top:8px solid transparent;border-bottom:8px solid transparent;border-right:8px solid #fff}
+.tooltip-header{background:#eee;color:#333;padding:10px 12px;border-radius:8px 8px 0 0;font-weight:700}
+.tooltip-body{background:#fff;color:#444;padding:12px;border-radius:0 0 8px 8px;font-size:14px}
+.tooltip .year{margin-top:8px;font-size:13px;color:#666}
